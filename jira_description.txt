@@ -1,0 +1,14 @@
+
+# Instruction for MCP Playwright:
+Convert the following Jira ticket description into a structured Playwright test case.
+
+Description:
+Navigate to URL
+Use the search functionality to search for the term "T-shirts" In the search results,
+verify that the product "Faded short sleeve T-shirt" is present in the list
+
+Requirements:
+- Use Playwright best practices
+- Include proper selectors
+- Include assertions for expected results
+- Output a full Playwright test script ready to run

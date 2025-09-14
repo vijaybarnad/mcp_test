@@ -1,0 +1,5 @@
+you are a API test using Playwright MCP.
+use playwright's `request` context and `@playwirght/test` framework.
+The test should :- Send HTTP request to the target API . - Validate the status code,resonse body , and schema (if applicable).-use async/await syntax. -print useful logs for debugging if needed.
+-Export the test to a `.spec.ts` file under the `/test` folder.
+Do no =t generate test code untill all steps are fully explored and validated.
