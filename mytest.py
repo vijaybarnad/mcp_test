@@ -34,7 +34,7 @@ response = requests.get(
 )
 
 if response.status_code != 200:
-    print(f"❌ Failed to get Jira issue: {response.status_code} {response.text}")
+    print(f" Failed to get Jira issue: {response.status_code} {response.text}")
     exit(1)
 
 issue_data = response.json()
