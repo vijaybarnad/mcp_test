@@ -6,11 +6,11 @@ import openai
 # ---------------------------
 # Configuration
 # ---------------------------
-JIRA_URL = "https://localcodejira.atlassian.net/rest/api/3/issue/SCRUM-2"
-EMAIL = "minelonesomestranger123@gmail.com"
-API_TOKEN = "ATATT3xFfGF0WsGeE9Hmo_vy6yWac2SuVg0jOiK5U8dbykrP6rKuIMehoByYSJ8N3z8cDr2BAOjdgjHMuCSnxAreFeEeZRvV2X_kTXh0grcWxBi1SR2xGlh0G9Y6ZPquuJ6VJWR2XfMWocTtsXYYVlTTLRO2G2TovG-ovuqRlc0etGXNQ7oaRUc=3E19A183"
+JIRA_URL = ""
+EMAIL = ""
+API_TOKEN = ""
 
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = ""
 GENERATED_TEST_FILE = 'generated_test.spec.ts'
 
 def extract_text_from_adf(node):
